@@ -1,0 +1,2494 @@
+{
+ "schemaVersion": 1,
+ "lastUpdated": "2026-12-06",
+ "description": "Question bank for New Zealand Year 4-5 learning packs. Every question used in a generated pack is recorded here so future packs can avoid repeats.",
+ "conventions": {
+  "idFormat": "<SUBJECT><edition>-<number>, e.g. EN2-01 = English, Preview Edition 2, item 01",
+  "subjects": {
+   "EN": "English",
+   "MA": "Mathematics",
+   "SC": "Science",
+   "SS": "Social Studies",
+   "TR": "Te Reo Māori"
+  },
+  "prompts": "English only; te reo Māori vocabulary appears only inside Te Reo Māori subject questions.",
+  "answers": "Full answers, sample responses and marking notes are in the pack PDFs. answerRef gives the answer-key page.",
+  "normalization": "lowercase; macrons and accents folded to plain letters; all non-alphanumeric characters replaced with spaces; whitespace collapsed."
+ },
+ "workflow": {
+  "beforeGeneratingNewPack": [
+   "Read question-bank.json and build a set of every normalized prompt.",
+   "For each candidate question, apply the same normalization (lowercase, fold macrons, non-alphanumeric to spaces, collapse whitespace).",
+   "Reject any candidate whose normalized prompt exactly matches an existing item; rewrite it with a new context, numbers or wording.",
+   "Also check topic overlap at worksheet level: do not reuse a passage topic, scenario or data set from an earlier pack even if the wording changes.",
+   "Generate only after all candidates pass; keep this file open during generation.",
+   "After the pack is approved, append every new item with id, subject, level, skill, prompt, normalized, answerRef and pack."
+  ],
+  "afterGeneratingNewPack": [
+   "Append new items; renumber within subject and edition; update lastUpdated and packs[].questions.",
+   "Run the duplicate check again across the whole file and confirm zero matches within the new edition."
+  ]
+ },
+ "packs": [
+  {
+   "id": "preview-v1",
+   "date": "2026-12-06",
+   "file": "nz-year4-5-learning-pack-preview.html",
+   "pdf": "nz-year4-5-learning-pack-preview.pdf",
+   "note": "Bilingual preview edition (superseded). Questions were seeded into the bank so later editions do not repeat them.",
+   "questions": [
+    {
+     "id": "EN1-01",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "When does the tūī visit the garden?",
+     "normalized": "when does the tui visit the garden",
+     "answerRef": "P.3",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "EN1-02",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "What two things does the writer compare to something else in paragraph 1? /",
+     "normalized": "what two things does the writer compare to something else in paragraph 1",
+     "answerRef": "P.3",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "EN1-03",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "Why does the writer call the tūī a “pollen taxi”?",
+     "normalized": "why does the writer call the tui a pollen taxi",
+     "answerRef": "P.3",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "EN1-04",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "Find one word in the text that means “makes a series of short, sharp sounds”.",
+     "normalized": "find one word in the text that means makes a series of short sharp sounds",
+     "answerRef": "P.3",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "EN1-05",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "What is the main idea of this text? (a) Tūī are dangerous birds. (b) A tūī visits a garden and carries pollen from flower to flower. (c) Flax flowers are hard to find.",
+     "normalized": "what is the main idea of this text a tui are dangerous birds b a tui visits a garden and carries pollen from flower to flower c flax flowers are hard to find",
+     "answerRef": "P.3",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "EN1-06",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "Write one sentence from the text that shows the writer’s sense of humour.",
+     "normalized": "write one sentence from the text that shows the writer s sense of humour",
+     "answerRef": "P.3",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "EN1-07",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "Choose their / there / they’re : “The twins left ______ boots over ______, so ______ going to be late.”",
+     "normalized": "choose their there they re the twins left boots over so going to be late",
+     "answerRef": "P.3",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "EN1-08",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "Add correct capital letters and punctuation: “on saturday my class visited the museum in wellington”",
+     "normalized": "add correct capital letters and punctuation on saturday my class visited the museum in wellington",
+     "answerRef": "P.3",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "EN1-09",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "Correct the spelling: recieve, becos, wos, frend",
+     "normalized": "correct the spelling recieve becos wos frend",
+     "answerRef": "P.3",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "EN1-10",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "Add an adverb to complete the sentence: “The tūī sang ________.”",
+     "normalized": "add an adverb to complete the sentence the tui sang",
+     "answerRef": "P.3",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "MA1-01",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "In 4,382, what is the value of the digit 8? ________",
+     "normalized": "in 4 382 what is the value of the digit 8",
+     "answerRef": "P.5",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "MA1-02",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "Write 6,057 in expanded form: __________________________",
+     "normalized": "write 6 057 in expanded form",
+     "answerRef": "P.5",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "MA1-03",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "Write the next two numbers: 6, 12, 18, ____, ____",
+     "normalized": "write the next two numbers 6 12 18",
+     "answerRef": "P.5",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "MA1-04",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "Round 487 to the nearest 100: ________",
+     "normalized": "round 487 to the nearest 100",
+     "answerRef": "P.5",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "MA1-05",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "386 + 247 = ________ 74 − 28 = ________",
+     "normalized": "386 247 74 28",
+     "answerRef": "P.5",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "MA1-06",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "6 × 7 = ____ 8 × 9 = ____ 56 ÷ 7 = ____",
+     "normalized": "6 7 8 9 56 7",
+     "answerRef": "P.5",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "MA1-07",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "384 ÷ 8 = ________",
+     "normalized": "384 8",
+     "answerRef": "P.5",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "MA1-08",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "½ = __/8 ¾ of 24 = ________",
+     "normalized": "1 2 8 3 4 of 24",
+     "answerRef": "P.5",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "MA1-09",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "Which is bigger, ⅔ or ⅗? Show how you know. ____________________________",
+     "normalized": "which is bigger 2 3 or 3 5 show how you know",
+     "answerRef": "P.5",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "MA1-10",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "A hāngī feeds 96 people. If 8 people sit at each table, how many tables are needed?",
+     "normalized": "a hangi feeds 96 people if 8 people sit at each table how many tables are needed",
+     "answerRef": "P.5",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "MA1-11",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "Mere buys 3 kūmara pies at $4.50 each. She pays with a $20 note. How much change does she get?",
+     "normalized": "mere buys 3 kumara pies at 4 50 each she pays with a 20 note how much change does she get",
+     "answerRef": "P.5",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "MA1-12",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "A tūī flies 350 m to a tree, then 275 m to a flax bush. How far does it fly altogether?",
+     "normalized": "a tui flies 350 m to a tree then 275 m to a flax bush how far does it fly altogether",
+     "answerRef": "P.5",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "MA1-13",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "A rectangle is 8 cm long and 5 cm wide. Perimeter = ______ Area = ______",
+     "normalized": "a rectangle is 8 cm long and 5 cm wide perimeter area",
+     "answerRef": "P.5",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "MA1-14",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "A square has a perimeter of 36 cm. Side length = ______ Area = ______",
+     "normalized": "a square has a perimeter of 36 cm side length area",
+     "answerRef": "P.5",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "MA1-15",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "Which is heavier: 2 kg or 1,500 g? ______",
+     "normalized": "which is heavier 2 kg or 1 500 g",
+     "answerRef": "P.5",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "MA1-16",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "¾ of 1 litre = ______ mL",
+     "normalized": "3 4 of 1 litre ml",
+     "answerRef": "P.5",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "MA1-17",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "Which fruit is the most popular? ________",
+     "normalized": "which fruit is the most popular",
+     "answerRef": "P.5",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "MA1-18",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "How many more votes did bananas get than pears? ________",
+     "normalized": "how many more votes did bananas get than pears",
+     "answerRef": "P.5",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "MA1-19",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "How many students voted in total? ________",
+     "normalized": "how many students voted in total",
+     "answerRef": "P.5",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "MA1-20",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "Draw a bar graph of this data on the grid your teacher/parent gives you (or in your maths book).",
+     "normalized": "draw a bar graph of this data on the grid your teacher parent gives you or in your maths book",
+     "answerRef": "P.5",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "SC1-01",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "Put the life cycle of a frog in order: froglet, eggs, adult frog, tadpole ______ → ______ → ______ → ______",
+     "normalized": "put the life cycle of a frog in order froglet eggs adult frog tadpole",
+     "answerRef": "P.7",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "SC1-02",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "A kiwi has nostrils at the very tip of its beak. Explain how this helps the kiwi find food. ____________________________________________________________",
+     "normalized": "a kiwi has nostrils at the very tip of its beak explain how this helps the kiwi find food",
+     "answerRef": "P.7",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "SC1-03",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "Name the three main stages of the water cycle: ________, ________, ________",
+     "normalized": "name the three main stages of the water cycle",
+     "answerRef": "P.7",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "SC1-04",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "A cold glass of water gets wet on the outside. Why? ____________________________________________________________",
+     "normalized": "a cold glass of water gets wet on the outside why",
+     "answerRef": "P.7",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "SC1-05",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "A ball rolls down a slide. Which force pulls it down? ________ Which force slows it down on the grass? ________",
+     "normalized": "a ball rolls down a slide which force pulls it down which force slows it down on the grass",
+     "answerRef": "P.7",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "SS1-01",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "Which city is the capital of New Zealand? ________",
+     "normalized": "which city is the capital of new zealand",
+     "answerRef": "P.9",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "SS1-02",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "mixed (Preview Edition 1)",
+     "prompt": "Name one mountain range in the South Island: ________",
+     "normalized": "name one mountain range in the south island",
+     "answerRef": "P.9",
+     "pack": "preview-v1",
+     "source": "extracted"
+    },
+    {
+     "id": "EN1-11",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Writing",
+     "prompt": "Writing task: describe your favourite place in New Zealand, using a plan and descriptive language.",
+     "normalized": "writing task describe your favourite place in new zealand using a plan and descriptive language",
+     "answerRef": "P.3",
+     "pack": "preview-v1",
+     "source": "supplement"
+    },
+    {
+     "id": "SC1-06",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Physical World",
+     "prompt": "Draw and label a simple circuit with a battery, wires and a bulb.",
+     "normalized": "draw and label a simple circuit with a battery wires and a bulb",
+     "answerRef": "P.7",
+     "pack": "preview-v1",
+     "source": "supplement"
+    },
+    {
+     "id": "SC1-07",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Investigation",
+     "prompt": "Plan a fair test to compare which paper towel brand absorbs the most water.",
+     "normalized": "plan a fair test to compare which paper towel brand absorbs the most water",
+     "answerRef": "P.7",
+     "pack": "preview-v1",
+     "source": "supplement"
+    },
+    {
+     "id": "SS1-03",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "Place and Environment",
+     "prompt": "Match each New Zealand city to its island: Auckland, Christchurch, Wellington, Dunedin.",
+     "normalized": "match each new zealand city to its island auckland christchurch wellington dunedin",
+     "answerRef": "P.9",
+     "pack": "preview-v1",
+     "source": "supplement"
+    },
+    {
+     "id": "SS1-04",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "Place and Environment",
+     "prompt": "Name the capital city of New Zealand and one mountain range in the South Island.",
+     "normalized": "name the capital city of new zealand and one mountain range in the south island",
+     "answerRef": "P.9",
+     "pack": "preview-v1",
+     "source": "supplement"
+    },
+    {
+     "id": "SS1-05",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "History",
+     "prompt": "Put these events on a timeline: Polynesian arrival, Tasman, Cook, Treaty of Waitangi, women’s suffrage.",
+     "normalized": "put these events on a timeline polynesian arrival tasman cook treaty of waitangi women s suffrage",
+     "answerRef": "P.9",
+     "pack": "preview-v1",
+     "source": "supplement"
+    },
+    {
+     "id": "SS1-06",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "Identity",
+     "prompt": "Explain the Māori concepts kaitiakitanga, whānau and rangatira.",
+     "normalized": "explain the maori concepts kaitiakitanga whanau and rangatira",
+     "answerRef": "P.9",
+     "pack": "preview-v1",
+     "source": "supplement"
+    },
+    {
+     "id": "SS1-07",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "Community",
+     "prompt": "Why do communities have rules? Give two reasons.",
+     "normalized": "why do communities have rules give two reasons",
+     "answerRef": "P.9",
+     "pack": "preview-v1",
+     "source": "supplement"
+    },
+    {
+     "id": "SS1-08",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "Inquiry",
+     "prompt": "Choose a special place in New Zealand and write two inquiry questions about it.",
+     "normalized": "choose a special place in new zealand and write two inquiry questions about it",
+     "answerRef": "P.9",
+     "pack": "preview-v1",
+     "source": "supplement"
+    },
+    {
+     "id": "TR1-01",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Greetings",
+     "prompt": "Match the greetings: Kia ora, Mōrena, Ka kite anō, Ngā mihi, Haere mai.",
+     "normalized": "match the greetings kia ora morena ka kite ano nga mihi haere mai",
+     "answerRef": "P.11",
+     "pack": "preview-v1",
+     "source": "supplement"
+    },
+    {
+     "id": "TR1-02",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Numbers",
+     "prompt": "Write numbers in digits and in Māori: tahi, whā, waru, tekau, tekau mā rima.",
+     "normalized": "write numbers in digits and in maori tahi wha waru tekau tekau ma rima",
+     "answerRef": "P.11",
+     "pack": "preview-v1",
+     "source": "supplement"
+    },
+    {
+     "id": "TR1-03",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Colours",
+     "prompt": "Name the colours in te reo Māori: whero, kākāriki, kikorangi, kōwhai.",
+     "normalized": "name the colours in te reo maori whero kakariki kikorangi kowhai",
+     "answerRef": "P.11",
+     "pack": "preview-v1",
+     "source": "supplement"
+    },
+    {
+     "id": "TR1-04",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Place names",
+     "prompt": "Match the Māori place names: Tāmaki Makaurau, Te Whanganui-a-Tara, Ōtautahi, Ōtepoti.",
+     "normalized": "match the maori place names tamaki makaurau te whanganui a tara otautahi otepoti",
+     "answerRef": "P.11",
+     "pack": "preview-v1",
+     "source": "supplement"
+    },
+    {
+     "id": "TR1-05",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Sentence patterns",
+     "prompt": "Ask and answer: Kei te pēhea koe? Ko wai tō ingoa? Nō hea koe?",
+     "normalized": "ask and answer kei te pehea koe ko wai to ingoa no hea koe",
+     "answerRef": "P.11",
+     "pack": "preview-v1",
+     "source": "supplement"
+    },
+    {
+     "id": "TR1-06",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Pronunciation",
+     "prompt": "Pronunciation tips: macrons, wh and ng sounds in te reo Māori.",
+     "normalized": "pronunciation tips macrons wh and ng sounds in te reo maori",
+     "answerRef": "P.11",
+     "pack": "preview-v1",
+     "source": "supplement"
+    }
+   ]
+  },
+  {
+   "id": "preview-v2",
+   "date": "2026-12-06",
+   "file": "nz-year4-5-learning-pack-v2.html",
+   "pdf": "nz-year4-5-learning-pack-v2.pdf",
+   "note": "All-English edition. Answers on separate pages. Five worksheet pages per subject.",
+   "questions": [
+    {
+     "id": "EN2-01",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Reading A: Narrative Text",
+     "prompt": "Where was the gecko when the class first saw it?",
+     "normalized": "where was the gecko when the class first saw it",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-02",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Reading A: Narrative Text",
+     "prompt": "What did the gecko’s throat do? Why does the writer describe it as “like a tiny heartbeat”?",
+     "normalized": "what did the gecko s throat do why does the writer describe it as like a tiny heartbeat",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-03",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Reading A: Narrative Text",
+     "prompt": "Why did Mr Patel think the gecko had come into the classroom?",
+     "normalized": "why did mr patel think the gecko had come into the classroom",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-04",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Reading A: Narrative Text",
+     "prompt": "What does the word stubby mean? Use the text to help you explain.",
+     "normalized": "what does the word stubby mean use the text to help you explain",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-05",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Reading A: Narrative Text",
+     "prompt": "Why might a gecko drop its tail? Use evidence from the text in your answer.",
+     "normalized": "why might a gecko drop its tail use evidence from the text in your answer",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-06",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Reading A: Narrative Text",
+     "prompt": "How did Ana feel at the end of the story? Which words tell you this?",
+     "normalized": "how did ana feel at the end of the story which words tell you this",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-07",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Reading A: Narrative Text",
+     "prompt": "Find one simile in the passage and write it out.",
+     "normalized": "find one simile in the passage and write it out",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-08",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Reading B: Information Report",
+     "prompt": "What is a puke ? Write the meaning in your own words.",
+     "normalized": "what is a puke write the meaning in your own words",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-09",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Reading B: Information Report",
+     "prompt": "How do new kūmara plants start? Explain the two steps described in the text.",
+     "normalized": "how do new kumara plants start explain the two steps described in the text",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-10",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Reading B: Information Report",
+     "prompt": "Give two reasons why kūmara were stored in a pātaka.",
+     "normalized": "give two reasons why kumara were stored in a pataka",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-11",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Reading B: Information Report",
+     "prompt": "Explain what a hāngī is and how it works, in two or three sentences.",
+     "normalized": "explain what a hangi is and how it works in two or three sentences",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-12",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Reading B: Information Report",
+     "prompt": "Find a simile in the text and copy it.",
+     "normalized": "find a simile in the text and copy it",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-13",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Reading B: Information Report",
+     "prompt": "Which of these statements is an opinion? (a) Kūmara are grown in Aotearoa. (b) A pātaka is a raised storehouse. (c) A hāngī cooks food in an earth oven. (d) Hāngī food is the best food in the world.",
+     "normalized": "which of these statements is an opinion a kumara are grown in aotearoa b a pataka is a raised storehouse c a hangi cooks food in an earth oven d hangi food is the best food in the world",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-14",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Reading B: Information Report",
+     "prompt": "Why does the writer describe the smell at the end of the text? What effect does this have on the reader?",
+     "normalized": "why does the writer describe the smell at the end of the text what effect does this have on the reader",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-15",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Spelling & Grammar",
+     "prompt": "Choose the correct word: to / too / two “I walked ______ school and ate ______ much cake with ______ friends.”",
+     "normalized": "choose the correct word to too two i walked school and ate much cake with friends",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-16",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Spelling & Grammar",
+     "prompt": "Choose the correct word: hear / here “Did you ______ the bell? Please come ______.”",
+     "normalized": "choose the correct word hear here did you the bell please come",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-17",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Spelling & Grammar",
+     "prompt": "Add the apostrophe in the right place. (a) my mums car (b) the childrens books",
+     "normalized": "add the apostrophe in the right place a my mums car b the childrens books",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-18",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Spelling & Grammar",
+     "prompt": "Write the plural form: box → ______ baby → ______ sheep → ______ leaf → ______",
+     "normalized": "write the plural form box baby sheep leaf",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-19",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Spelling & Grammar",
+     "prompt": "Choose the correct verb form. (a) Yesterday we paddled; tomorrow we ______ (paddle). (b) She ______ (walk) to school every day.",
+     "normalized": "choose the correct verb form a yesterday we paddled tomorrow we paddle b she walk to school every day",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-20",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Spelling & Grammar",
+     "prompt": "Add correct punctuation and capital letters, including speech marks. wait for me called ana i have the map",
+     "normalized": "add correct punctuation and capital letters including speech marks wait for me called ana i have the map",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-21",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Spelling & Grammar",
+     "prompt": "Rewrite the sentence as a question: “The gecko is hiding under the desk.”",
+     "normalized": "rewrite the sentence as a question the gecko is hiding under the desk",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-22",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Spelling & Grammar",
+     "prompt": "Choose the correct word: “I did well / good on my spelling test.”",
+     "normalized": "choose the correct word i did well good on my spelling test",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-23",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Spelling & Grammar",
+     "prompt": "Circle the word that does not belong, then explain why: spotted, striped, plain, skipped",
+     "normalized": "circle the word that does not belong then explain why spotted striped plain skipped",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-24",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Spelling & Grammar",
+     "prompt": "Use each word in a sentence that shows its meaning: (a) distract ______________________________ (b) predator ______________________________",
+     "normalized": "use each word in a sentence that shows its meaning a distract b predator",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-25",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Figurative Language & Word Study",
+     "prompt": "Name the language feature used in each sentence: simile , metaphor or personification . (a) The wind whispered through the flax. ____________ (b) The moon is a silver coin. ____________ (c) Her smile was as warm as sunshine. ____________ (d) The tired waves dragged themselves onto the sand. ____________",
+     "normalized": "name the language feature used in each sentence simile metaphor or personification a the wind whispered through the flax b the moon is a silver coin c her smile was as warm as sunshine d the tired waves dragged themselves onto the sand",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-26",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Figurative Language & Word Study",
+     "prompt": "Write your own simile about rain. ____________________________________________",
+     "normalized": "write your own simile about rain",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-27",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Figurative Language & Word Study",
+     "prompt": "Write your own metaphor about the sky. ____________________________________________",
+     "normalized": "write your own metaphor about the sky",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-28",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Figurative Language & Word Study",
+     "prompt": "Match each prefix to its meaning: un- ______ re- ______ dis- ______ Meanings: (a) again (b) not / opposite of (c) not / away",
+     "normalized": "match each prefix to its meaning un re dis meanings a again b not opposite of c not away",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-29",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Figurative Language & Word Study",
+     "prompt": "Add the correct prefix to complete each word: (a) ______build (build again) (b) ______happy (not happy) (c) ______agree (not agree)",
+     "normalized": "add the correct prefix to complete each word a build build again b happy not happy c agree not agree",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-30",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Figurative Language & Word Study",
+     "prompt": "Put these words in alphabetical order: bridge, beach, bramble, boulder, breeze ______, ______, ______, ______, ______",
+     "normalized": "put these words in alphabetical order bridge beach bramble boulder breeze",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-31",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Figurative Language & Word Study",
+     "prompt": "Which word would you find on the page between the guide words marble and marsh ? market, map, meadow Answer: ________",
+     "normalized": "which word would you find on the page between the guide words marble and marsh market map meadow answer",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-01",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Number & Place Value",
+     "prompt": "In 57,204, what is the value of the digit 7? ________",
+     "normalized": "in 57 204 what is the value of the digit 7",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-02",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Number & Place Value",
+     "prompt": "Write 40,806 in expanded form. ____________________________",
+     "normalized": "write 40 806 in expanded form",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-03",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Number & Place Value",
+     "prompt": "Order these numbers from smallest to largest: 5,098 5,908 5,089 5,809 ______, ______, ______, ______",
+     "normalized": "order these numbers from smallest to largest 5 098 5 908 5 089 5 809",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-04",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Number & Place Value",
+     "prompt": "Round 3,652 to the nearest 100: ________ to the nearest 1,000: ________",
+     "normalized": "round 3 652 to the nearest 100 to the nearest 1 000",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-05",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Number & Place Value",
+     "prompt": "Skip count by 7: 7, 14, 21, ____, ____, ____",
+     "normalized": "skip count by 7 7 14 21",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-06",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Number & Place Value",
+     "prompt": "Write the number that is 10 more than 2,496: ________ Write the number that is 100 less than 2,496: ________",
+     "normalized": "write the number that is 10 more than 2 496 write the number that is 100 less than 2 496",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-07",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Number & Place Value",
+     "prompt": "Write 8,305 in words. ____________________________________________",
+     "normalized": "write 8 305 in words",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-08",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Number & Place Value",
+     "prompt": "Which is greater: 6,099 or 6,909? ________",
+     "normalized": "which is greater 6 099 or 6 909",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-09",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Number & Place Value",
+     "prompt": "What number is 1,000 less than 12,450? ________",
+     "normalized": "what number is 1 000 less than 12 450",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-10",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Number & Place Value",
+     "prompt": "Round 47,850 to the nearest 1,000: ________",
+     "normalized": "round 47 850 to the nearest 1 000",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-11",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Operations & Word Problems",
+     "prompt": "468 + 275 = ________",
+     "normalized": "468 275",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-12",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Operations & Word Problems",
+     "prompt": "832 − 457 = ________",
+     "normalized": "832 457",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-13",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Operations & Word Problems",
+     "prompt": "7 × 8 = ____ 9 × 6 = ____ 72 ÷ 8 = ____",
+     "normalized": "7 8 9 6 72 8",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-14",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Operations & Word Problems",
+     "prompt": "47 ÷ 5 = ____ remainder ____",
+     "normalized": "47 5 remainder",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-15",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Operations & Word Problems",
+     "prompt": "Estimate: 398 + 204 ≈ ________",
+     "normalized": "estimate 398 204",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-16",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Operations & Word Problems",
+     "prompt": "6 × ____ = 54",
+     "normalized": "6 54",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-17",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Operations & Word Problems",
+     "prompt": "81 ÷ ____ = 9",
+     "normalized": "81 9",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-18",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Operations & Word Problems",
+     "prompt": "Double 47 = ________ Half of 86 = ________",
+     "normalized": "double 47 half of 86",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-19",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Operations & Word Problems",
+     "prompt": "5 × 20 = ____ 4 × 300 = ____",
+     "normalized": "5 20 4 300",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-20",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Operations & Word Problems",
+     "prompt": "1,000 − 468 = ________",
+     "normalized": "1 000 468",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-21",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Operations & Word Problems",
+     "prompt": "A rugby team scores 4 tries worth 5 points each and 2 penalties worth 3 points each. What is the total score? ________",
+     "normalized": "a rugby team scores 4 tries worth 5 points each and 2 penalties worth 3 points each what is the total score",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-22",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Operations & Word Problems",
+     "prompt": "The school library has 350 books. 128 are out on loan. How many books are on the shelves? ________",
+     "normalized": "the school library has 350 books 128 are out on loan how many books are on the shelves",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-23",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Operations & Word Problems",
+     "prompt": "A kapa haka group practises for 45 minutes on Monday, 30 minutes on Wednesday and 1 hour on Friday. How many minutes in total? ________",
+     "normalized": "a kapa haka group practises for 45 minutes on monday 30 minutes on wednesday and 1 hour on friday how many minutes in total",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-24",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Operations & Word Problems",
+     "prompt": "A pack of 24 pencils costs $6. (a) How much do 4 packs cost? ________ (b) If 4 packs are shared equally among 8 children, how many pencils does each child get? ________",
+     "normalized": "a pack of 24 pencils costs 6 a how much do 4 packs cost b if 4 packs are shared equally among 8 children how many pencils does each child get",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-25",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Operations & Word Problems",
+     "prompt": "Tama saves $12 each week. How many weeks will it take him to save $96? ________",
+     "normalized": "tama saves 12 each week how many weeks will it take him to save 96",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-26",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Fractions & Decimals",
+     "prompt": "What is 3/5 of 25? ________",
+     "normalized": "what is 3 5 of 25",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-27",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Fractions & Decimals",
+     "prompt": "Complete the equivalent fractions: 2/3 = ____/9 4/8 = 1/____",
+     "normalized": "complete the equivalent fractions 2 3 9 4 8 1",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-28",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Fractions & Decimals",
+     "prompt": "Write each fraction in simplest form: 6/12 = ________ 10/15 = ________",
+     "normalized": "write each fraction in simplest form 6 12 10 15",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-29",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Fractions & Decimals",
+     "prompt": "Which is bigger: 3/4 or 5/8? Show your working. ____________________________",
+     "normalized": "which is bigger 3 4 or 5 8 show your working",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-30",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Fractions & Decimals",
+     "prompt": "2/7 + 3/7 = ________",
+     "normalized": "2 7 3 7",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-31",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Fractions & Decimals",
+     "prompt": "A pizza is cut into 8 equal slices. Sam eats 3 slices. What fraction of the pizza is left? ________",
+     "normalized": "a pizza is cut into 8 equal slices sam eats 3 slices what fraction of the pizza is left",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-32",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Fractions & Decimals",
+     "prompt": "In 4.36, what does the digit 6 represent? ________",
+     "normalized": "in 4 36 what does the digit 6 represent",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-33",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Fractions & Decimals",
+     "prompt": "Order from smallest to largest: 0.7 0.07 0.77 0.17 ______, ______, ______, ______",
+     "normalized": "order from smallest to largest 0 7 0 07 0 77 0 17",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-34",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Fractions & Decimals",
+     "prompt": "$6.45 + $3.20 = ________ $10.00 − $4.75 = ________",
+     "normalized": "6 45 3 20 10 00 4 75",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-35",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Fractions & Decimals",
+     "prompt": "0.5 + 0.25 = ________ 1.2 + 0.8 = ________",
+     "normalized": "0 5 0 25 1 2 0 8",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-36",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Fractions & Decimals",
+     "prompt": "Write as a decimal: 1/4 = ________ 3/4 = ________",
+     "normalized": "write as a decimal 1 4 3 4",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-37",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Fractions & Decimals",
+     "prompt": "Which is larger: 0.6 or 0.58? Explain how you know. ____________________________",
+     "normalized": "which is larger 0 6 or 0 58 explain how you know",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-38",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Measurement & Geometry",
+     "prompt": "3.5 m = ______ cm 2,400 g = ______ kg 1,500 mL = ______ L",
+     "normalized": "3 5 m cm 2 400 g kg 1 500 ml l",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-39",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Measurement & Geometry",
+     "prompt": "Which is longer: 0.8 m or 75 cm? ________",
+     "normalized": "which is longer 0 8 m or 75 cm",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-40",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Measurement & Geometry",
+     "prompt": "A recipe needs 250 mL of milk. How many millilitres are needed for 3 batches? ________",
+     "normalized": "a recipe needs 250 ml of milk how many millilitres are needed for 3 batches",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-41",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Measurement & Geometry",
+     "prompt": "A film starts at 9:15 am and ends at 10:05 am. How long is the film? ________",
+     "normalized": "a film starts at 9 15 am and ends at 10 05 am how long is the film",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-42",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Measurement & Geometry",
+     "prompt": "Write 3:30 pm in 24-hour time: ________ Write 09:45 in words: ________",
+     "normalized": "write 3 30 pm in 24 hour time write 09 45 in words",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-43",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Measurement & Geometry",
+     "prompt": "A rectangle is 12 cm long and 7 cm wide. Perimeter = ________ Area = ________",
+     "normalized": "a rectangle is 12 cm long and 7 cm wide perimeter area",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-44",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Measurement & Geometry",
+     "prompt": "An L-shaped classroom is made from a 6 m × 4 m rectangle with a 2 m × 2 m square removed. Area = ________ m²",
+     "normalized": "an l shaped classroom is made from a 6 m 4 m rectangle with a 2 m 2 m square removed area m2",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-45",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Measurement & Geometry",
+     "prompt": "A cube has sides of 3 cm. What is its volume? ________ cm³",
+     "normalized": "a cube has sides of 3 cm what is its volume cm3",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-46",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Measurement & Geometry",
+     "prompt": "A right angle is ______°. A straight angle is ______°.",
+     "normalized": "a right angle is a straight angle is",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-47",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Measurement & Geometry",
+     "prompt": "Match each angle type to its size: acute ______ obtuse ______ right ______ (a) exactly 90° (b) less than 90° (c) between 90° and 180°",
+     "normalized": "match each angle type to its size acute obtuse right a exactly 90 b less than 90 c between 90 and 180",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-48",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Measurement & Geometry",
+     "prompt": "How many sides does a hexagon have? ________ A quadrilateral? ________",
+     "normalized": "how many sides does a hexagon have a quadrilateral",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-49",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Measurement & Geometry",
+     "prompt": "The three angles inside a triangle add up to ______°.",
+     "normalized": "the three angles inside a triangle add up to",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-50",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Statistics & Problem Solving",
+     "prompt": "Which activity is the most popular? ________",
+     "normalized": "which activity is the most popular",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-51",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Statistics & Problem Solving",
+     "prompt": "How many more students chose swimming than cycling? ________",
+     "normalized": "how many more students chose swimming than cycling",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-52",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Statistics & Problem Solving",
+     "prompt": "What was the total number of votes? ________",
+     "normalized": "what was the total number of votes",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-53",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Statistics & Problem Solving",
+     "prompt": "Draw a bar graph of the data in your maths book. Label both axes.",
+     "normalized": "draw a bar graph of the data in your maths book label both axes",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-54",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Statistics & Problem Solving",
+     "prompt": "What is the mean (average) number of students per activity? ________",
+     "normalized": "what is the mean average number of students per activity",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-55",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Statistics & Problem Solving",
+     "prompt": "Continue the pattern: 3, 6, 12, 24, ____, ____",
+     "normalized": "continue the pattern 3 6 12 24",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-56",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Statistics & Problem Solving",
+     "prompt": "Continue the pattern: 1, 4, 9, 16, ____",
+     "normalized": "continue the pattern 1 4 9 16",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-57",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Statistics & Problem Solving",
+     "prompt": "A mystery number has three digits. It is even. Its digits add up to 10. The hundreds digit is 4 and the tens digit is 2. What is the number? ________",
+     "normalized": "a mystery number has three digits it is even its digits add up to 10 the hundreds digit is 4 and the tens digit is 2 what is the number",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-58",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Statistics & Problem Solving",
+     "prompt": "You have one 10c coin, one 20c coin and one 50c coin. How many different totals can you make using one or more coins? List them. ____________________________________________",
+     "normalized": "you have one 10c coin one 20c coin and one 50c coin how many different totals can you make using one or more coins list them",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "MA2-59",
+     "subject": "Mathematics",
+     "level": "2-3",
+     "skill": "Statistics & Problem Solving",
+     "prompt": "A square garden has a perimeter of 28 m. What is its area? ________ m²",
+     "normalized": "a square garden has a perimeter of 28 m what is its area m2",
+     "answerRef": "P.28–29",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-01",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Living World",
+     "prompt": "Use this food chain to answer the questions: leaf → caterpillar → pīwakawaka (a) Which organism is the producer? ________ (b) Name the two consumers. ________",
+     "normalized": "use this food chain to answer the questions leaf caterpillar piwakawaka a which organism is the producer b name the two consumers",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-02",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Living World",
+     "prompt": "What would happen to the pīwakawaka if all the caterpillars disappeared? Explain your answer.",
+     "normalized": "what would happen to the piwakawaka if all the caterpillars disappeared explain your answer",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-03",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Living World",
+     "prompt": "Label the job of each flower part: petals ________ pollen ________ ovary ________ (a) attracts insects (b) contains seeds (c) powder that helps make seeds",
+     "normalized": "label the job of each flower part petals pollen ovary a attracts insects b contains seeds c powder that helps make seeds",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-04",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Living World",
+     "prompt": "A plant is kept on a dark shelf. Its leaves turn yellow. Explain why, using what you know about how plants make food.",
+     "normalized": "a plant is kept on a dark shelf its leaves turn yellow explain why using what you know about how plants make food",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-05",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Living World",
+     "prompt": "Put the butterfly life cycle in order: butterfly, egg, pupa, caterpillar ______ → ______ → ______ → ______",
+     "normalized": "put the butterfly life cycle in order butterfly egg pupa caterpillar",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-06",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Living World",
+     "prompt": "A wētā hides in dark, damp places during the day. Give one reason why this helps it survive.",
+     "normalized": "a weta hides in dark damp places during the day give one reason why this helps it survive",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-07",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Living World",
+     "prompt": "A kea is an alpine parrot. Name one adaptation of the kea and explain how it helps the kea survive.",
+     "normalized": "a kea is an alpine parrot name one adaptation of the kea and explain how it helps the kea survive",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-08",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Physical World",
+     "prompt": "Which objects would a magnet attract? iron nail, plastic ruler, paper clip, glass jar ____________________________",
+     "normalized": "which objects would a magnet attract iron nail plastic ruler paper clip glass jar",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-09",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Physical World",
+     "prompt": "Why do rugby boots have studs? Explain using the word friction .",
+     "normalized": "why do rugby boots have studs explain using the word friction",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-10",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Physical World",
+     "prompt": "Why is a wet bathroom floor slippery? Use the word friction in your answer.",
+     "normalized": "why is a wet bathroom floor slippery use the word friction in your answer",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-11",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Physical World",
+     "prompt": "Match the simple machine to its use: seesaw ______ flagpole rope ______ ramp ______ (a) lever (b) pulley (c) inclined plane",
+     "normalized": "match the simple machine to its use seesaw flagpole rope ramp a lever b pulley c inclined plane",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-12",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Physical World",
+     "prompt": "Which force can act without touching: gravity or friction? ________",
+     "normalized": "which force can act without touching gravity or friction",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-13",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Physical World",
+     "prompt": "A shadow forms when light is ________ by an object.",
+     "normalized": "a shadow forms when light is by an object",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-14",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Physical World",
+     "prompt": "Why are shadows longer in the early morning than at midday?",
+     "normalized": "why are shadows longer in the early morning than at midday",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-15",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Physical World",
+     "prompt": "You twang a ruler on the edge of a desk. Then you shorten the part that sticks out and twang it again. What happens to the pitch, and why?",
+     "normalized": "you twang a ruler on the edge of a desk then you shorten the part that sticks out and twang it again what happens to the pitch and why",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-16",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Physical World",
+     "prompt": "Match each state of matter: ice ______ water ______ steam ______ (a) liquid (b) gas (c) solid",
+     "normalized": "match each state of matter ice water steam a liquid b gas c solid",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-17",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Physical World",
+     "prompt": "What happens to water particles when water is heated?",
+     "normalized": "what happens to water particles when water is heated",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-18",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Planet Earth and Beyond",
+     "prompt": "What causes the seasons? ____________________________",
+     "normalized": "what causes the seasons",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-19",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Planet Earth and Beyond",
+     "prompt": "Why are summer days in New Zealand longer than winter days?",
+     "normalized": "why are summer days in new zealand longer than winter days",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-20",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Planet Earth and Beyond",
+     "prompt": "What misunderstanding about the seasons does the text correct?",
+     "normalized": "what misunderstanding about the seasons does the text correct",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-21",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Planet Earth and Beyond",
+     "prompt": "Name the four seasons in order, starting with summer: ________, ________, ________, ________",
+     "normalized": "name the four seasons in order starting with summer",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-22",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Planet Earth and Beyond",
+     "prompt": "Why does London have summer in July while New Zealand has winter? Explain.",
+     "normalized": "why does london have summer in july while new zealand has winter explain",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-23",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Planet Earth and Beyond",
+     "prompt": "What is Earth’s axis? ____________________________",
+     "normalized": "what is earth s axis",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-24",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Planet Earth and Beyond",
+     "prompt": "If Earth were not tilted, how would the seasons be different?",
+     "normalized": "if earth were not tilted how would the seasons be different",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-25",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Investigation A: Ramp and Toy Car",
+     "prompt": "Why must the ramp height stay the same for every test? ____________________________",
+     "normalized": "why must the ramp height stay the same for every test",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-26",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Investigation A: Ramp and Toy Car",
+     "prompt": "Why is it better to repeat each test three times instead of once? ____________________________",
+     "normalized": "why is it better to repeat each test three times instead of once",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-27",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Investigation A: Ramp and Toy Car",
+     "prompt": "Name one thing that could make this test unfair. ____________________________",
+     "normalized": "name one thing that could make this test unfair",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-28",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Investigation B: Salt and Ice",
+     "prompt": "Match each word to its meaning: observation ______ inference ______ prediction ______ fair test ______ (a) a statement about what you think will happen (b) something you notice or measure (c) an explanation based on evidence (d) changing one thing and keeping the rest the same",
+     "normalized": "match each word to its meaning observation inference prediction fair test a a statement about what you think will happen b something you notice or measure c an explanation based on evidence d changing one thing and keeping the rest the same",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-29",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Investigation B: Salt and Ice",
+     "prompt": "Write a testable question you could investigate about paper planes. ____________________________________________",
+     "normalized": "write a testable question you could investigate about paper planes",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-30",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Investigation B: Salt and Ice",
+     "prompt": "If you tested paper planes, name two things you would keep the same to make it a fair test. ____________________________",
+     "normalized": "if you tested paper planes name two things you would keep the same to make it a fair test",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-31",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Investigation B: Salt and Ice",
+     "prompt": "Why do road crews spread salt on icy roads in winter? Use your investigation to help you explain.",
+     "normalized": "why do road crews spread salt on icy roads in winter use your investigation to help you explain",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SS2-01",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "Place and Environment",
+     "prompt": "Match each place or feature to its description: Aoraki / Mount Cook ______ Lake Taupō ______ Cook Strait ______ Waikato River ______ (a) New Zealand’s longest river (b) the highest mountain (c) the largest lake (d) the water between the North and South Islands",
+     "normalized": "match each place or feature to its description aoraki mount cook lake taupo cook strait waikato river a new zealand s longest river b the highest mountain c the largest lake d the water between the north and south islands",
+     "answerRef": "P.31",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SS2-02",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "Place and Environment",
+     "prompt": "Which island has more volcanoes, the North Island or the South Island? ________",
+     "normalized": "which island has more volcanoes the north island or the south island",
+     "answerRef": "P.31",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SS2-03",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "Place and Environment",
+     "prompt": "In the box, sketch a simple map of New Zealand. Label: North Island, South Island, Cook Strait, Pacific Ocean, Tasman Sea.",
+     "normalized": "in the box sketch a simple map of new zealand label north island south island cook strait pacific ocean tasman sea",
+     "answerRef": "P.31",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SS2-04",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "Place and Environment",
+     "prompt": "Why do many New Zealand cities sit near the coast or beside rivers? Give two reasons. ____________________________________________",
+     "normalized": "why do many new zealand cities sit near the coast or beside rivers give two reasons",
+     "answerRef": "P.31",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SS2-05",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "Early Māori History and Te Tiriti o Waitangi",
+     "prompt": "How did Polynesian explorers navigate across the Pacific? Name two methods.",
+     "normalized": "how did polynesian explorers navigate across the pacific name two methods",
+     "answerRef": "P.31",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SS2-06",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "Early Māori History and Te Tiriti o Waitangi",
+     "prompt": "What is a pā? Give one reason why pā were often built on hills.",
+     "normalized": "what is a pa give one reason why pa were often built on hills",
+     "answerRef": "P.31",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SS2-07",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "Early Māori History and Te Tiriti o Waitangi",
+     "prompt": "What was a marae used for? Give two uses.",
+     "normalized": "what was a marae used for give two uses",
+     "answerRef": "P.31",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SS2-08",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "Early Māori History and Te Tiriti o Waitangi",
+     "prompt": "When and where was Te Tiriti o Waitangi first signed?",
+     "normalized": "when and where was te tiriti o waitangi first signed",
+     "answerRef": "P.31",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SS2-09",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "Early Māori History and Te Tiriti o Waitangi",
+     "prompt": "Why is Waitangi Day important in Aotearoa New Zealand?",
+     "normalized": "why is waitangi day important in aotearoa new zealand",
+     "answerRef": "P.31",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SS2-10",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "Early Māori History and Te Tiriti o Waitangi",
+     "prompt": "Match the Māori word to its meaning: tūpuna ______ whenua ______ waka ______ marae ______ (a) land (b) ancestors (c) community meeting place (d) canoe",
+     "normalized": "match the maori word to its meaning tupuna whenua waka marae a land b ancestors c community meeting place d canoe",
+     "answerRef": "P.31",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SS2-11",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "Early Māori History and Te Tiriti o Waitangi",
+     "prompt": "Why do you think the Treaty is called the founding document of New Zealand? Write two or three sentences.",
+     "normalized": "why do you think the treaty is called the founding document of new zealand write two or three sentences",
+     "answerRef": "P.31",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SS2-12",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "A Changing Nation",
+     "prompt": "Put the four events in order from earliest to latest. Write the years. ______ → ______ → ______ → ______",
+     "normalized": "put the four events in order from earliest to latest write the years",
+     "answerRef": "P.31",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SS2-13",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "A Changing Nation",
+     "prompt": "How did the gold discoveries change towns like Dunedin? Give two changes.",
+     "normalized": "how did the gold discoveries change towns like dunedin give two changes",
+     "answerRef": "P.31",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SS2-14",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "A Changing Nation",
+     "prompt": "Railways connected towns and farms in the 1870s and 1880s. Name one effect of this on people’s lives.",
+     "normalized": "railways connected towns and farms in the 1870s and 1880s name one effect of this on people s lives",
+     "answerRef": "P.31",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SS2-15",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "A Changing Nation",
+     "prompt": "Why might a city need to rebuild after an earthquake? Use the Napier example.",
+     "normalized": "why might a city need to rebuild after an earthquake use the napier example",
+     "answerRef": "P.31",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SS2-16",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "A Changing Nation",
+     "prompt": "What does it mean when a language becomes “official”? ____________________________",
+     "normalized": "what does it mean when a language becomes official",
+     "answerRef": "P.31",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SS2-17",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "A Changing Nation",
+     "prompt": "Match each cause to its likely effect: gold is discovered ______ railways are built ______ a volcano erupts ______ (a) travel becomes faster and goods reach markets (b) people and money arrive quickly (c) nearby land and buildings are covered in ash",
+     "normalized": "match each cause to its likely effect gold is discovered railways are built a volcano erupts a travel becomes faster and goods reach markets b people and money arrive quickly c nearby land and buildings are covered in ash",
+     "answerRef": "P.31",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SS2-18",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "A Changing Nation",
+     "prompt": "Choose one of the events above. Write one way it affected ordinary families at the time.",
+     "normalized": "choose one of the events above write one way it affected ordinary families at the time",
+     "answerRef": "P.31",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SS2-19",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "Identity, Community and Kaitiakitanga",
+     "prompt": "Match the te reo Māori words used in a pepeha to their meanings: maunga ______ awa ______ moana ______ iwi ______ (a) river (b) mountain (c) tribe or people (d) sea",
+     "normalized": "match the te reo maori words used in a pepeha to their meanings maunga awa moana iwi a river b mountain c tribe or people d sea",
+     "answerRef": "P.31",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SS2-20",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "Identity, Community and Kaitiakitanga",
+     "prompt": "Why do people share a pepeha? Write one or two sentences.",
+     "normalized": "why do people share a pepeha write one or two sentences",
+     "answerRef": "P.31",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SS2-21",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "Identity, Community and Kaitiakitanga",
+     "prompt": "Name two groups that help your community. Explain what each group does. ____________________________________________",
+     "normalized": "name two groups that help your community explain what each group does",
+     "answerRef": "P.31",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SS2-22",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "Identity, Community and Kaitiakitanga",
+     "prompt": "Kaitiakitanga means guardianship or care for the land and environment. List three ways a family can care for a local beach.",
+     "normalized": "kaitiakitanga means guardianship or care for the land and environment list three ways a family can care for a local beach",
+     "answerRef": "P.31",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SS2-23",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "Identity, Community and Kaitiakitanga",
+     "prompt": "Design a poster for a community clean-up day. Write a title: ____________________________________________ Write a slogan: ____________________________________________ Draw the poster in your exercise book.",
+     "normalized": "design a poster for a community clean up day write a title write a slogan draw the poster in your exercise book",
+     "answerRef": "P.31",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SS2-24",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "Identity, Community and Kaitiakitanga",
+     "prompt": "Why is it important to include everyone in a community event? Give two reasons.",
+     "normalized": "why is it important to include everyone in a community event give two reasons",
+     "answerRef": "P.31",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SS2-25",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "Working with Sources and Inquiry",
+     "prompt": "Write P for primary source and S for secondary source. (a) a photo taken at a parade in 1950 ____ (b) a textbook chapter about the parade ____ (c) a diary entry from 1950 ____ (d) a museum website summary ____ (e) an interview with your grandparent about school days ____ (f) an encyclopedia article ____",
+     "normalized": "write p for primary source and s for secondary source a a photo taken at a parade in 1950 b a textbook chapter about the parade c a diary entry from 1950 d a museum website summary e an interview with your grandparent about school days f an encyclopedia article",
+     "answerRef": "P.31",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SS2-26",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "Working with Sources and Inquiry",
+     "prompt": "Write F for fact and O for opinion. (a) Wellington is the capital of New Zealand. ____ (b) Wellington is the best city in New Zealand. ____ (c) Te Tiriti o Waitangi was signed in 1840. ____ (d) Summer is more fun than winter. ____",
+     "normalized": "write f for fact and o for opinion a wellington is the capital of new zealand b wellington is the best city in new zealand c te tiriti o waitangi was signed in 1840 d summer is more fun than winter",
+     "answerRef": "P.31",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SS2-27",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "Working with Sources and Inquiry",
+     "prompt": "What does this letter tell us about the town? Give two details.",
+     "normalized": "what does this letter tell us about the town give two details",
+     "answerRef": "P.31",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SS2-28",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "Working with Sources and Inquiry",
+     "prompt": "What can this letter not tell us about life at that time? Give one example.",
+     "normalized": "what can this letter not tell us about life at that time give one example",
+     "answerRef": "P.31",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SS2-29",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "Working with Sources and Inquiry",
+     "prompt": "Why would a historian find a letter like this useful?",
+     "normalized": "why would a historian find a letter like this useful",
+     "answerRef": "P.31",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-01",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Pronunciation and Greetings",
+     "prompt": "Te reo Māori has five vowels. Write the long form of each vowel using a macron: a → ____ e → ____ i → ____ o → ____ u → ____",
+     "normalized": "te reo maori has five vowels write the long form of each vowel using a macron a e i o u",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-02",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Pronunciation and Greetings",
+     "prompt": "Split each word into syllables: whānau → ________ Aotearoa → ________ kūmara → ________",
+     "normalized": "split each word into syllables whanau aotearoa kumara",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-03",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Pronunciation and Greetings",
+     "prompt": "The letters wh sound like “f”. The letters ng sound like the “ng” in “singer”. Which words contain wh ? Which contain ng ? whare ngā waiata whenua ngeru wh: ________________ ng: ________________",
+     "normalized": "the letters wh sound like f the letters ng sound like the ng in singer which words contain wh which contain ng whare nga waiata whenua ngeru wh ng",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-04",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Pronunciation and Greetings",
+     "prompt": "Match each greeting to its meaning: Tēnā koe ______ Kia ora koutou ______ Ka kite āpōpō ______ Hei kōnei ______ Pō mārie ______ (a) hello to many people (b) good night (c) see you tomorrow (d) goodbye — said by the person leaving (e) hello to one person",
+     "normalized": "match each greeting to its meaning tena koe kia ora koutou ka kite apopo hei konei po marie a hello to many people b good night c see you tomorrow d goodbye said by the person leaving e hello to one person",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-05",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Pronunciation and Greetings",
+     "prompt": "It is 8:30 am. You greet your teacher. Which greeting from the list fits best? ________",
+     "normalized": "it is 8 30 am you greet your teacher which greeting from the list fits best",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-06",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Pronunciation and Greetings",
+     "prompt": "Write one greeting you could use when leaving school at the end of the day. ________________",
+     "normalized": "write one greeting you could use when leaving school at the end of the day",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-07",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Numbers, Days and Weather",
+     "prompt": "Write each number in digits: tekau mā tahi = ____ rua tekau = ____ toru tekau mā rima = ____ whā tekau mā waru = ____",
+     "normalized": "write each number in digits tekau ma tahi rua tekau toru tekau ma rima wha tekau ma waru",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-08",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Numbers, Days and Weather",
+     "prompt": "Write each number in te reo Māori: 16 = ______________ 30 = ______________ 52 = ______________ 100 = ______________",
+     "normalized": "write each number in te reo maori 16 30 52 100",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-09",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Numbers, Days and Weather",
+     "prompt": "How many people? Write the total in digits: rua tekau mā rima = ______________",
+     "normalized": "how many people write the total in digits rua tekau ma rima",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-10",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Numbers, Days and Weather",
+     "prompt": "Match the days: Rāhina ______ Rātū ______ Rāmere ______ Rātapu ______ (a) Friday (b) Sunday (c) Monday (d) Tuesday",
+     "normalized": "match the days rahina ratu ramere ratapu a friday b sunday c monday d tuesday",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-11",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Numbers, Days and Weather",
+     "prompt": "Write Wednesday and Thursday in te reo Māori: ______________ ______________",
+     "normalized": "write wednesday and thursday in te reo maori",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-12",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Numbers, Days and Weather",
+     "prompt": "Which day comes after Rāmere? ______________",
+     "normalized": "which day comes after ramere",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-13",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Numbers, Days and Weather",
+     "prompt": "Match the weather words: paki ______ ua ______ kapua ______ hau ______ rā ______ (a) rain (b) sun (c) fine weather (d) cloud (e) wind",
+     "normalized": "match the weather words paki ua kapua hau ra a rain b sun c fine weather d cloud e wind",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-14",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Numbers, Days and Weather",
+     "prompt": "Answer the question “Kei te pēhea te āhua o te rangi?” (What is the weather like?) using one weather word from above. ____________________________________________",
+     "normalized": "answer the question kei te pehea te ahua o te rangi what is the weather like using one weather word from above",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-15",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Numbers, Days and Weather",
+     "prompt": "Write today’s day in te reo Māori: ______________",
+     "normalized": "write today s day in te reo maori",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-16",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Whānau and the Body",
+     "prompt": "Match each person to the correct meaning: whaea / māmā ______ matua / pāpā ______ kuia ______ koroua ______ tamaiti ______ hoa ______ (a) grandfather (b) mother (c) friend (d) father (e) grandmother (f) child",
+     "normalized": "match each person to the correct meaning whaea mama matua papa kuia koroua tamaiti hoa a grandfather b mother c friend d father e grandmother f child",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-17",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Whānau and the Body",
+     "prompt": "Write two sentences about your whānau. Use this pattern: “Ko [name] tōku [relationship].” 1. ____________________________________________ 2. ____________________________________________",
+     "normalized": "write two sentences about your whanau use this pattern ko name toku relationship 1 2",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-18",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Whānau and the Body",
+     "prompt": "Match the body parts: upoko ______ whatu ______ taringa ______ ihu ______ waha ______ ringa ______ waewae ______ (a) nose (b) mouth (c) head (d) ear (e) eye (f) leg or foot (g) hand or arm",
+     "normalized": "match the body parts upoko whatu taringa ihu waha ringa waewae a nose b mouth c head d ear e eye f leg or foot g hand or arm",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-19",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Whānau and the Body",
+     "prompt": "Ask and answer: “Ko wai tō hoa?” (Who is your friend?) — “Ko ______________ tōku hoa.”",
+     "normalized": "ask and answer ko wai to hoa who is your friend ko toku hoa",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-20",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Whānau and the Body",
+     "prompt": "“E hia ō hoa?” (How many friends do you have?) — Answer in te reo Māori: “E ______________ āku hoa.”",
+     "normalized": "e hia o hoa how many friends do you have answer in te reo maori e aku hoa",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-21",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Verbs and Sentence Patterns",
+     "prompt": "Match each verb to its meaning: oma ______ waiata ______ ako ______ moe ______ kai ______ pānui ______ (a) sing (b) sleep (c) run (d) eat (e) read (f) learn",
+     "normalized": "match each verb to its meaning oma waiata ako moe kai panui a sing b sleep c run d eat e read f learn",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-22",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Verbs and Sentence Patterns",
+     "prompt": "Write three sentences saying what you are doing. Use a different verb each time. 1. Kei te ______________ ahau. 2. Kei te ______________ ahau. 3. Kei te ______________ ahau.",
+     "normalized": "write three sentences saying what you are doing use a different verb each time 1 kei te ahau 2 kei te ahau 3 kei te ahau",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-23",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Verbs and Sentence Patterns",
+     "prompt": "Translate into English: “Kei te pānui ahau.” ____________________________________________",
+     "normalized": "translate into english kei te panui ahau",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-24",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Verbs and Sentence Patterns",
+     "prompt": "What does “Kei te hiakai ahau” mean? (a) I am walking (b) I am hungry (c) I am reading (d) I am singing — ____",
+     "normalized": "what does kei te hiakai ahau mean a i am walking b i am hungry c i am reading d i am singing",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-25",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Verbs and Sentence Patterns",
+     "prompt": "Write the question “What are you doing?” in te reo Māori: ____________________________________________",
+     "normalized": "write the question what are you doing in te reo maori",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-26",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Verbs and Sentence Patterns",
+     "prompt": "A friend asks “Kei te aha koe?” Write a true answer about yourself: ____________________________________________",
+     "normalized": "a friend asks kei te aha koe write a true answer about yourself",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-27",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Place Names and Pepeha",
+     "prompt": "Match each Māori place name to its English name: Kirikiriroa ______ Whakatū ______ Te Papaioea ______ Ahuriri ______ (a) Napier (b) Hamilton (c) Palmerston North (d) Nelson",
+     "normalized": "match each maori place name to its english name kirikiriroa whakatu te papaioea ahuriri a napier b hamilton c palmerston north d nelson",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-28",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Place Names and Pepeha",
+     "prompt": "Match each word to its meaning: maunga ______ awa ______ moana ______ iwi ______ marae ______ (a) river (b) mountain (c) meeting ground (d) tribe (e) sea",
+     "normalized": "match each word to its meaning maunga awa moana iwi marae a river b mountain c meeting ground d tribe e sea",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-29",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Place Names and Pepeha",
+     "prompt": "Complete the pepeha template with your own details: Ko ______________ te maunga. (My mountain is ______.) Ko ______________ te awa. (My river is ______.) Ko ______________ te iwi. (My people are ______.) Ko ______________ ahau. (I am ______.)",
+     "normalized": "complete the pepeha template with your own details ko te maunga my mountain is ko te awa my river is ko te iwi my people are ko ahau i am",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-30",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Place Names and Pepeha",
+     "prompt": "Match each practice to its description: waiata ______ haka ______ poi ______ mihi ______ (a) a dance with a challenge or story (b) a song (c) a greeting or speech (d) a performance using small balls on strings",
+     "normalized": "match each practice to its description waiata haka poi mihi a a dance with a challenge or story b a song c a greeting or speech d a performance using small balls on strings",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-31",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Place Names and Pepeha",
+     "prompt": "“Tēnā koutou katoa” means “Greetings to you all.” Where might you hear this said? ____________________________________________",
+     "normalized": "tena koutou katoa means greetings to you all where might you hear this said",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "TR2-32",
+     "subject": "Te Reo Māori",
+     "level": "2-3",
+     "skill": "Place Names and Pepeha",
+     "prompt": "Why is it important to pronounce Māori place names correctly? Write one or two sentences. ____________________________________________ ____________________________________________",
+     "normalized": "why is it important to pronounce maori place names correctly write one or two sentences",
+     "answerRef": "P.32",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-32",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Writing",
+     "prompt": "Recount writing task: write about a time you helped someone, with a plan and 6-10 sentences.",
+     "normalized": "recount writing task write about a time you helped someone with a plan and 6 10 sentences",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "EN2-33",
+     "subject": "English",
+     "level": "2-3",
+     "skill": "Writing",
+     "prompt": "Persuasive writing task: should every class have a vegetable garden? Give three reasons and a conclusion.",
+     "normalized": "persuasive writing task should every class have a vegetable garden give three reasons and a conclusion",
+     "answerRef": "P.27",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-32",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Investigation",
+     "prompt": "Investigation A: which surface lets a toy car roll furthest? Plan a fair test, record results and write a conclusion.",
+     "normalized": "investigation a which surface lets a toy car roll furthest plan a fair test record results and write a conclusion",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SC2-33",
+     "subject": "Science",
+     "level": "2-3",
+     "skill": "Investigation",
+     "prompt": "Investigation B: does salt make ice melt faster? Plan a fair test, record results and write a conclusion.",
+     "normalized": "investigation b does salt make ice melt faster plan a fair test record results and write a conclusion",
+     "answerRef": "P.30",
+     "pack": "preview-v2"
+    },
+    {
+     "id": "SS2-30",
+     "subject": "Social Studies",
+     "level": "2-3",
+     "skill": "Inquiry",
+     "prompt": "Inquiry planner: my place in Aotearoa — write three questions and name one source.",
+     "normalized": "inquiry planner my place in aotearoa write three questions and name one source",
+     "answerRef": "P.31",
+     "pack": "preview-v2"
+    }
+   ]
+  }
+ ]
+}
